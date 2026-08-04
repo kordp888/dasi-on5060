@@ -69,4 +69,4 @@ An AI service designed from first principles for 50–60s users:
 
 ---
 
-*Built by [Hwang Sukha](https://github.com/kordp888) — AI Native Product Builder. AI should be accessible to everyone.*
+*Built by [Derrick Hwang](https://github.com/kordp888) — AI Native Product Builder. AI should be accessible to everyone.*
