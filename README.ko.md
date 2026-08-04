@@ -2,6 +2,7 @@
 
 > **5060 세대를 다시 ON 시키는 AI 접근성 프로젝트 — 나의 미션 대표 프로젝트**
 
+🌐 라이브: [dasion-app.vercel.app](https://dasion-app.vercel.app)
 🌐 English version: [README.md](./README.md)
 
 ## 왜 만드나

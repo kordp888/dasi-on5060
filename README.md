@@ -3,6 +3,7 @@
 > **Turning people back ON. AI accessibility for Koreans in their 50s and 60s.**
 
 🎯 **This is my mission flagship** — the project that answers *why* I build.
+🌐 **Live:** [dasion-app.vercel.app](https://dasion-app.vercel.app) — voice-first PWA, Korean
 🇰🇷 한국어 요약은 [README.ko.md](./README.ko.md)를 참고하세요.
 
 ---
@@ -27,9 +28,7 @@ Technology should adapt to people — not the other way around.
 
 ## Solution
 
-<!-- TODO: replace with actual product description. Current framing: -->
-
-An AI service designed from first principles for 50–60s users:
+**다시온5060** ([live](https://dasion-app.vercel.app)) — ask about any confusing smartphone task out loud, get walked through it one step at a time. An AI service designed from first principles for 50–60s users:
 
 - **Conversation-first UX** — talk, don't navigate; no menus to memorize
 - **Korean-native** — built for how this generation actually speaks and reads
@@ -57,7 +56,7 @@ An AI service designed from first principles for 50–60s users:
 
 - [x] Problem discovery & target user definition
 - [ ] User interviews (50–60s) <!-- TODO: count/insights -->
-- [ ] MVP prototype
+- [x] MVP prototype — [dasion-app.vercel.app](https://dasion-app.vercel.app) (voice-first PWA)
 - [ ] Pilot with real users
 - [ ] Public release
 
