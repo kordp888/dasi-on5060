@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/icon.png" width="120" alt="다시ON 5060"></p>
+
 # 다시ON5060 (Dasi-ON 5060)
 
 > **Turning people back ON. AI accessibility for Koreans in their 50s and 60s.**
