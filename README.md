@@ -70,4 +70,4 @@ Technology should adapt to people — not the other way around.
 
 ---
 
-*Built by [Derrick Hwang](https://github.com/kordp888) — AI Native Product Builder. AI should be accessible to everyone.*
+*Built by [Derrick Hwang](https://github.com/kordp888) — AI Native Product Manager. AI should be accessible to everyone.*
