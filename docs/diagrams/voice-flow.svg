@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">다시ON5060 음성 응답 흐름</title>
+  <desc id="desc">사용자 음성을 브라우저 STT와 Edge Function이 처리하고, 안전 규칙을 거쳐 화면 텍스트와 spokenText 낭독으로 전달하는 흐름</desc>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#0B2E5C"/>
+    </marker>
+    <marker id="arrow-teal" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#0A7D77"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#071E3D" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      .title { font: 700 46px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; fill: #071E3D; }
+      .subtitle { font: 500 22px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; fill: #6B7480; }
+      .label { font: 700 26px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; fill: #16202B; }
+      .label-white { font: 700 26px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; fill: #FFFFFF; }
+      .body { font: 500 19px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; fill: #6B7480; }
+      .body-dark { font: 600 18px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; fill: #16202B; }
+      .body-white { font: 500 18px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; fill: #FFFFFF; }
+      .code { font: 600 17px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #0A7D77; }
+      .badge { font: 700 16px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; fill: #A66206; letter-spacing: 1px; }
+      .arrow { fill: none; stroke: #0B2E5C; stroke-width: 4; marker-end: url(#arrow); }
+      .arrow-teal { fill: none; stroke: #0A7D77; stroke-width: 4; marker-end: url(#arrow-teal); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <rect x="72" y="55" width="370" height="42" rx="21" fill="#EEF2F7" stroke="#E08A12" stroke-width="2"/>
+  <text x="257" y="82" text-anchor="middle" class="badge">배포 제품 6개 중 접근성 대표 프로젝트</text>
+  <text x="72" y="158" class="title">질문을 지금 실행할 다음 1단계로 바꿉니다</text>
+  <text x="72" y="197" class="subtitle">음성 입력부터 화면 안내와 낭독까지 이어지는 검증된 응답 구조</text>
+
+  <path class="arrow" d="M322 310 H408"/>
+  <path class="arrow" d="M718 310 H804"/>
+
+  <g filter="url(#shadow)">
+    <rect x="72" y="246" width="250" height="128" rx="24" fill="#0B2E5C"/>
+    <text x="197" y="301" text-anchor="middle" class="label-white">사용자 음성</text>
+    <text x="197" y="337" text-anchor="middle" class="body-white">한국어 질문</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="408" y="246" width="310" height="128" rx="24" fill="#EEF2F7" stroke="#DFE3E8" stroke-width="2"/>
+    <text x="563" y="291" text-anchor="middle" class="label">브라우저 STT</text>
+    <text x="563" y="325" text-anchor="middle" class="code">interimResults=true</text>
+    <text x="563" y="350" text-anchor="middle" class="code">continuous=true</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="804" y="246" width="270" height="128" rx="24" fill="#071E3D"/>
+    <text x="939" y="301" text-anchor="middle" class="label-white">Edge Function</text>
+    <text x="939" y="337" text-anchor="middle" class="body-white">요청 검증과 응답 처리</text>
+  </g>
+
+  <path class="arrow" d="M939 374 V437"/>
+
+  <g filter="url(#shadow)">
+    <rect x="590" y="437" width="698" height="185" rx="24" fill="#EEF2F7" stroke="#DFE3E8" stroke-width="2"/>
+    <text x="622" y="480" class="label">시스템 프롬프트</text>
+    <text x="622" y="512" class="body">열 가지 안전·안내 규칙</text>
+
+    <rect x="622" y="535" width="198" height="59" rx="14" fill="#FFFFFF" stroke="#DFE3E8"/>
+    <text x="721" y="559" text-anchor="middle" class="body-dark">위치를 단정하지 않고</text>
+    <text x="721" y="582" text-anchor="middle" class="body-dark">버튼 이름으로 안내</text>
+
+    <rect x="840" y="535" width="198" height="59" rx="14" fill="#FFFFFF" stroke="#DFE3E8"/>
+    <text x="939" y="559" text-anchor="middle" class="body-dark">확실하지 않은 색과</text>
+    <text x="939" y="582" text-anchor="middle" class="body-dark">모양은 생략</text>
+
+    <rect x="1058" y="535" width="198" height="59" rx="14" fill="#FFFFFF" stroke="#DFE3E8"/>
+    <text x="1157" y="559" text-anchor="middle" class="body-dark">송금·결제는</text>
+    <text x="1157" y="582" text-anchor="middle" class="body-dark">주의를 먼저 안내</text>
+  </g>
+
+  <path class="arrow" d="M939 622 V676"/>
+
+  <g filter="url(#shadow)">
+    <rect x="480" y="676" width="918" height="146" rx="24" fill="#FFFFFF" stroke="#0B2E5C" stroke-width="3"/>
+    <text x="520" y="722" class="label">JSON 응답</text>
+    <text x="520" y="757" class="code">instruction · needsDeviceInfo · done</text>
+    <line x1="925" y1="705" x2="925" y2="793" stroke="#DFE3E8" stroke-width="2"/>
+    <text x="975" y="734" class="label">화면 텍스트</text>
+    <text x="975" y="770" class="body">instruction 표시</text>
+    <text x="1190" y="734" class="label">음성 낭독</text>
+    <text x="1190" y="770" class="body">spokenText 분리 재생</text>
+  </g>
+
+  <path class="arrow-teal" d="M1074 310 H1370 V462"/>
+  <g filter="url(#shadow)">
+    <rect x="1310" y="462" width="220" height="132" rx="22" fill="#EEF2F7" stroke="#0A7D77" stroke-width="2"/>
+    <text x="1420" y="504" text-anchor="middle" class="body-dark">서버 환경 미설정</text>
+    <text x="1420" y="535" text-anchor="middle" class="label">MOCK_STEPS</text>
+    <text x="1420" y="566" text-anchor="middle" class="body">데모 흐름 유지</text>
+  </g>
+  <path class="arrow-teal" d="M1420 594 V646 H1360 V676"/>
+</svg>
