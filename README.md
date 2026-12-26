@@ -64,6 +64,5 @@ Function은 열 가지 안내 규칙을 적용하고 `instruction`, `needsDevice
 이해하고 완료할 수 있도록, 복잡한 설명을 지금 실행할 수 있는 한 단계로 줄입니다.
 
 <p align="center">
-  Built by <a href="https://github.com/kordp888">Derrick Hwang</a>,
-  AI Native Product Manager
+  Built by <a href="https://github.com/kordp888">Derrick Hwang</a>
 </p>
